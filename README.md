@@ -13,12 +13,12 @@
 ### 机器人与物理推理
 
 - **[TOWER](https://tower-benchmark.com/)** · 双臂操作基准 · [代码](https://github.com/tower-benchmark/TOWER)
-- **[PhysicsMind](https://physicsmind-web.github.io/)** · 共同一作 · CoRL 2026 TAG Workshop Poster · [论文](https://arxiv.org/pdf/2601.16007) · [代码](https://github.com/marcozzxx810/PhysicsMind)
+- **[PhysicsMind](https://physicsmind-web.github.io/)** · CoRL 2026 TAG Workshop Poster · [论文](https://arxiv.org/pdf/2601.16007) · [代码](https://github.com/marcozzxx810/PhysicsMind)
 
 ### 序列决策与推理
 
-- **[SemBid](https://github.com/AlanYu04/SemBid-CIKM2026)** · 第一作者 · CIKM 2026 Oral · [论文](https://doi.org/10.1145/3799682.3840985)
-- **[Latent Reward Steering](https://github.com/jiakanglee/Latent-Reward-Steering)** · 共同一作 · EMNLP 2026 · [论文](https://aclanthology.org/2026.findings-emnlp.655/)
+- **[SemBid](https://github.com/AlanYu04/SemBid-CIKM2026)** · CIKM 2026 Oral · [论文](https://doi.org/10.1145/3799682.3840985)
+- **[Latent Reward Steering](https://github.com/jiakanglee/Latent-Reward-Steering)** · EMNLP 2026 · [论文](https://aclanthology.org/2026.findings-emnlp.655/)
 
 ### 科研工具
 
